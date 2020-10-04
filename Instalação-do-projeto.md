@@ -1,4 +1,10 @@
-# Como instalar o projeto?
-1. Clone o repositório do projeto na sua máquina com o comando: git clone https://github.com/HACKATONA-ES-2020/devSquad.git
-2. Digite o seguinte comando para executar o projeto: npm run dev
-3. Abra o arquivo index.html no seu navegador
+## **Como instalar o projeto:**
+Para instalar e rodar o projeto, execute os seguintes comandos no terminal. Para um dos comandos, 
+você precisará instalar o docker no seu computador.
+```
+git clone https://github.com/HACKATONA-ES-2020/devSquad.git
+cd devSquad
+npm install
+npm run dev
+docker-compose up
+```
