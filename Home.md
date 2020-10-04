@@ -1,0 +1,5 @@
+# **Projeto "Ajude seu vizinho"**
+![Logo do projeto](https://media.discordapp.net/attachments/761313781485142016/762119052247957544/logo.png)
+**Descrição:** Levando em consideração o alto índice de desemprego no período da pandemia, muitas pessoas optaram pela confecção de produtos caseiros e prestação de serviços a fim de complementar sua renda ou substituir o emprego perdido. Assim, o aplicativo “Ajude seu vizinho” tem como objetivo auxiliar uma pessoa da sua região que está passando por problemas financeiros a vender um produto ou serviço, intermediando o contato desta pessoa com possíveis compradores. O diferencial da nossa proposta é que o usuário que realiza a compra prioriza famílias que moram na mesma região que ele. 
+
+Desenvolvido pelo time devSquad - Arthur Ibarra, Arthur Oliano, Douglas Sobreira, Diogo Almeida, Fernanda Mello e Kevin Ribas nos dias 3 e 4 de outubro de 2020 na 4ª Hackatona de Engenharia de Software pela PUCRS.
