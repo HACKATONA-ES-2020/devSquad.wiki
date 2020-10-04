@@ -8,3 +8,4 @@ npm install
 npm run dev
 docker-compose up
 ```
+Depois basta digitar http://localhost/index.html no seu navegador para acessar o projeto.
